@@ -1,0 +1,68 @@
+# =========================
+# PYTHON ENVIRONMENT
+# =========================
+
+.venv/
+venv/
+env/
+
+# =========================
+# PYTHON CACHE
+# =========================
+
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# =========================
+# SECRETS
+# =========================
+
+.env
+.env.*
+!.env.example
+
+# =========================
+# CHROMADB
+# =========================
+
+chroma_db/
+chroma_db_*/
+
+# =========================
+# DOWNLOADED MODELS / CACHE
+# =========================
+
+.cache/
+models/
+
+# =========================
+# PRIVATE DOCUMENTS
+# =========================
+
+data/knowledge_base/local/*
+!data/knowledge_base/local/.gitkeep
+
+# =========================
+# GENERATED OUTPUTS
+# =========================
+
+outputs/
+logs/
+*.log
+
+# =========================
+# NOTEBOOK CACHE
+# =========================
+
+.ipynb_checkpoints/
+
+# =========================
+# WINDOWS / MAC FILES
+# =========================
+
+Thumbs.db
+.DS_Store
+desktop.ini

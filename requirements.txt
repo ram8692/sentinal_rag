@@ -1,0 +1,10 @@
+chromadb
+sentence-transformers
+scikit-learn
+pypdf
+pydantic
+gradio
+plotly
+tenacity
+pytest
+ollama
