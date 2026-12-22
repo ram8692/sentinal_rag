@@ -1,0 +1,7 @@
+Java is a popular programming language.
+
+Java supports object-oriented programming.
+
+Java is widely used for backend development.
+
+Spring Boot is a Java framework used to build REST APIs.
