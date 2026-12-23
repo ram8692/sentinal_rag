@@ -32,9 +32,10 @@ class SemanticGroup(BaseModel):
     summary: str
 
     paragraph_ids: list[int] = Field(
-        min_length=1,
-        description="IDs of consecutive original paragraphs."
-    )
+    min_length=1,
+    max_length=2,
+    description="Must contain 1 or 2 consecutive paragraph IDs only."
+)
 
 
 class SemanticGroups(BaseModel):
