@@ -1,0 +1,39 @@
+{
+  "model": "llama3.2:latest",
+  "knowledge_base": "data\\knowledge_base",
+  "documents_or_pdf_pages_loaded": 331,
+  "segments_attempted": 331,
+  "segments_successful": 327,
+  "segments_failed": 4,
+  "empty_documents_skipped": 0,
+  "valid_semantic_chunks": 883,
+  "rejected_chunks": 243,
+  "elapsed_seconds": 3013.5,
+  "output_file": "data\\semantic_chunks_preview.json",
+  "failures": [
+    {
+      "source": "Java.pdf",
+      "page": 22,
+      "segment_index": 1,
+      "error": "ReadTimeout: timed out"
+    },
+    {
+      "source": "Java.pdf",
+      "page": 57,
+      "segment_index": 1,
+      "error": "ReadTimeout: timed out"
+    },
+    {
+      "source": "Java.pdf",
+      "page": 141,
+      "segment_index": 1,
+      "error": "ReadTimeout: timed out"
+    },
+    {
+      "source": "Java.pdf",
+      "page": 170,
+      "segment_index": 1,
+      "error": "ReadTimeout: timed out"
+    }
+  ]
+}
