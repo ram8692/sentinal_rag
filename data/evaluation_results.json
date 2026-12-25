@@ -1,0 +1,1001 @@
+{
+  "project": "SentinelRAG",
+  "generated_at": "2026-12-25T17:28:02+05:30",
+  "dataset_path": "data\\eval_dataset.jsonl",
+  "question_count": 10,
+  "top_k": 20,
+  "coverage": {
+    "baseline_docs": {
+      "collection": "baseline_docs",
+      "chunk_count": 857,
+      "source_count": 3,
+      "source_page_count": 331,
+      "sources": [
+        "Java.pdf",
+        "java_notes.txt",
+        "spring_notes.md"
+      ]
+    },
+    "pro_docs": {
+      "collection": "pro_docs",
+      "chunk_count": 23,
+      "source_count": 1,
+      "source_page_count": 3,
+      "sources": [
+        "Java.pdf"
+      ]
+    }
+  },
+  "collections": {
+    "baseline_docs": {
+      "collection": "baseline_docs",
+      "top_k": 20,
+      "question_count": 10,
+      "aggregate": {
+        "recall@20": 1.0,
+        "mrr@20": 0.85,
+        "ndcg@20": 0.8892789260714372,
+        "avg_latency_ms": 24.74401000654325,
+        "successful_questions": 10,
+        "failed_questions": 0
+      },
+      "per_question": [
+        {
+          "question": "What is object-oriented programming?",
+          "category": "OOP basics",
+          "retrieved_count": 20,
+          "latency_ms": 39.32,
+          "recall@20": 1.0,
+          "mrr@20": 1.0,
+          "ndcg@20": 1.0,
+          "top_results": [
+            {
+              "rank": 1,
+              "id": "java_page_2_chunk_0",
+              "source": "Java.pdf",
+              "page": 2,
+              "distance": 0.29253089427948
+            },
+            {
+              "rank": 2,
+              "id": "java_page_3_chunk_0",
+              "source": "Java.pdf",
+              "page": 3,
+              "distance": 0.3027881383895874
+            },
+            {
+              "rank": 3,
+              "id": "java_page_2_chunk_2",
+              "source": "Java.pdf",
+              "page": 2,
+              "distance": 0.30700820684432983
+            },
+            {
+              "rank": 4,
+              "id": "java_page_2_chunk_3",
+              "source": "Java.pdf",
+              "page": 2,
+              "distance": 0.3529256582260132
+            },
+            {
+              "rank": 5,
+              "id": "java_page_2_chunk_1",
+              "source": "Java.pdf",
+              "page": 2,
+              "distance": 0.36285436153411865
+            }
+          ],
+          "error": null
+        },
+        {
+          "question": "Which languages are described as using classes and objects?",
+          "category": "OOP basics",
+          "retrieved_count": 20,
+          "latency_ms": 29.15,
+          "recall@20": 1.0,
+          "mrr@20": 1.0,
+          "ndcg@20": 1.0,
+          "top_results": [
+            {
+              "rank": 1,
+              "id": "java_page_2_chunk_3",
+              "source": "Java.pdf",
+              "page": 2,
+              "distance": 0.29233670234680176
+            },
+            {
+              "rank": 2,
+              "id": "java_page_3_chunk_0",
+              "source": "Java.pdf",
+              "page": 3,
+              "distance": 0.3402469754219055
+            },
+            {
+              "rank": 3,
+              "id": "java_page_72_chunk_0",
+              "source": "Java.pdf",
+              "page": 72,
+              "distance": 0.40573394298553467
+            },
+            {
+              "rank": 4,
+              "id": "java_page_310_chunk_2",
+              "source": "Java.pdf",
+              "page": 310,
+              "distance": 0.41891634464263916
+            },
+            {
+              "rank": 5,
+              "id": "java_page_2_chunk_2",
+              "source": "Java.pdf",
+              "page": 2,
+              "distance": 0.42704737186431885
+            }
+          ],
+          "error": null
+        },
+        {
+          "question": "What is a class in object-oriented programming?",
+          "category": "Classes and objects",
+          "retrieved_count": 20,
+          "latency_ms": 23.65,
+          "recall@20": 1.0,
+          "mrr@20": 1.0,
+          "ndcg@20": 1.0,
+          "top_results": [
+            {
+              "rank": 1,
+              "id": "java_page_2_chunk_3",
+              "source": "Java.pdf",
+              "page": 2,
+              "distance": 0.1268349289894104
+            },
+            {
+              "rank": 2,
+              "id": "java_page_3_chunk_0",
+              "source": "Java.pdf",
+              "page": 3,
+              "distance": 0.1618514060974121
+            },
+            {
+              "rank": 3,
+              "id": "java_page_72_chunk_0",
+              "source": "Java.pdf",
+              "page": 72,
+              "distance": 0.23988598585128784
+            },
+            {
+              "rank": 4,
+              "id": "java_page_2_chunk_2",
+              "source": "Java.pdf",
+              "page": 2,
+              "distance": 0.2581685781478882
+            },
+            {
+              "rank": 5,
+              "id": "java_page_310_chunk_2",
+              "source": "Java.pdf",
+              "page": 310,
+              "distance": 0.3553404211997986
+            }
+          ],
+          "error": null
+        },
+        {
+          "question": "What are the main aspects of object-oriented programming?",
+          "category": "Classes and objects",
+          "retrieved_count": 20,
+          "latency_ms": 25.76,
+          "recall@20": 1.0,
+          "mrr@20": 1.0,
+          "ndcg@20": 1.0,
+          "top_results": [
+            {
+              "rank": 1,
+              "id": "java_page_2_chunk_2",
+              "source": "Java.pdf",
+              "page": 2,
+              "distance": 0.38154536485671997
+            },
+            {
+              "rank": 2,
+              "id": "java_page_2_chunk_0",
+              "source": "Java.pdf",
+              "page": 2,
+              "distance": 0.40621334314346313
+            },
+            {
+              "rank": 3,
+              "id": "java_page_3_chunk_0",
+              "source": "Java.pdf",
+              "page": 3,
+              "distance": 0.43239104747772217
+            },
+            {
+              "rank": 4,
+              "id": "java_page_2_chunk_3",
+              "source": "Java.pdf",
+              "page": 2,
+              "distance": 0.44620275497436523
+            },
+            {
+              "rank": 5,
+              "id": "java_page_2_chunk_1",
+              "source": "Java.pdf",
+              "page": 2,
+              "distance": 0.45252013206481934
+            }
+          ],
+          "error": null
+        },
+        {
+          "question": "Which six OOP concepts are listed in the Java notes?",
+          "category": "OOP concepts",
+          "retrieved_count": 20,
+          "latency_ms": 22.31,
+          "recall@20": 1.0,
+          "mrr@20": 0.5,
+          "ndcg@20": 0.6309297535714575,
+          "top_results": [
+            {
+              "rank": 1,
+              "id": "java_page_1_chunk_0",
+              "source": "Java.pdf",
+              "page": 1,
+              "distance": 0.3671835660934448
+            },
+            {
+              "rank": 2,
+              "id": "java_page_2_chunk_0",
+              "source": "Java.pdf",
+              "page": 2,
+              "distance": 0.3823363780975342
+            },
+            {
+              "rank": 3,
+              "id": "java_page_71_chunk_0",
+              "source": "Java.pdf",
+              "page": 71,
+              "distance": 0.41148459911346436
+            },
+            {
+              "rank": 4,
+              "id": "java_page_3_chunk_0",
+              "source": "Java.pdf",
+              "page": 3,
+              "distance": 0.4516284465789795
+            },
+            {
+              "rank": 5,
+              "id": "java_page_2_chunk_2",
+              "source": "Java.pdf",
+              "page": 2,
+              "distance": 0.4566582441329956
+            }
+          ],
+          "error": null
+        },
+        {
+          "question": "What are some key features or advantages of OOP mentioned in the notes?",
+          "category": "OOP concepts",
+          "retrieved_count": 20,
+          "latency_ms": 22.32,
+          "recall@20": 1.0,
+          "mrr@20": 1.0,
+          "ndcg@20": 1.0,
+          "top_results": [
+            {
+              "rank": 1,
+              "id": "java_page_2_chunk_0",
+              "source": "Java.pdf",
+              "page": 2,
+              "distance": 0.5047421455383301
+            },
+            {
+              "rank": 2,
+              "id": "java_page_2_chunk_2",
+              "source": "Java.pdf",
+              "page": 2,
+              "distance": 0.5750994682312012
+            },
+            {
+              "rank": 3,
+              "id": "java_page_310_chunk_2",
+              "source": "Java.pdf",
+              "page": 310,
+              "distance": 0.6075778007507324
+            },
+            {
+              "rank": 4,
+              "id": "java_page_1_chunk_0",
+              "source": "Java.pdf",
+              "page": 1,
+              "distance": 0.6079286336898804
+            },
+            {
+              "rank": 5,
+              "id": "java_page_3_chunk_0",
+              "source": "Java.pdf",
+              "page": 3,
+              "distance": 0.6127486824989319
+            }
+          ],
+          "error": null
+        },
+        {
+          "question": "What does a class usually represent in a program?",
+          "category": "Classes and objects",
+          "retrieved_count": 20,
+          "latency_ms": 22.01,
+          "recall@20": 1.0,
+          "mrr@20": 0.5,
+          "ndcg@20": 0.6309297535714575,
+          "top_results": [
+            {
+              "rank": 1,
+              "id": "java_page_72_chunk_0",
+              "source": "Java.pdf",
+              "page": 72,
+              "distance": 0.27027785778045654
+            },
+            {
+              "rank": 2,
+              "id": "java_page_3_chunk_0",
+              "source": "Java.pdf",
+              "page": 3,
+              "distance": 0.27794748544692993
+            },
+            {
+              "rank": 3,
+              "id": "java_page_2_chunk_3",
+              "source": "Java.pdf",
+              "page": 2,
+              "distance": 0.31310272216796875
+            },
+            {
+              "rank": 4,
+              "id": "java_page_3_chunk_1",
+              "source": "Java.pdf",
+              "page": 3,
+              "distance": 0.3607635498046875
+            },
+            {
+              "rank": 5,
+              "id": "java_page_310_chunk_2",
+              "source": "Java.pdf",
+              "page": 310,
+              "distance": 0.42540252208709717
+            }
+          ],
+          "error": null
+        },
+        {
+          "question": "How does a class encapsulate behavior?",
+          "category": "Encapsulation",
+          "retrieved_count": 20,
+          "latency_ms": 20.89,
+          "recall@20": 1.0,
+          "mrr@20": 0.5,
+          "ndcg@20": 0.6309297535714575,
+          "top_results": [
+            {
+              "rank": 1,
+              "id": "java_page_72_chunk_0",
+              "source": "Java.pdf",
+              "page": 72,
+              "distance": 0.3905140161514282
+            },
+            {
+              "rank": 2,
+              "id": "java_page_3_chunk_1",
+              "source": "Java.pdf",
+              "page": 3,
+              "distance": 0.40496939420700073
+            },
+            {
+              "rank": 3,
+              "id": "java_page_3_chunk_0",
+              "source": "Java.pdf",
+              "page": 3,
+              "distance": 0.4073760509490967
+            },
+            {
+              "rank": 4,
+              "id": "java_page_249_chunk_1",
+              "source": "Java.pdf",
+              "page": 249,
+              "distance": 0.4180530905723572
+            },
+            {
+              "rank": 5,
+              "id": "java_page_147_chunk_2",
+              "source": "Java.pdf",
+              "page": 147,
+              "distance": 0.4306987524032593
+            }
+          ],
+          "error": null
+        },
+        {
+          "question": "How does a class encapsulate its state according to the notes?",
+          "category": "Encapsulation",
+          "retrieved_count": 20,
+          "latency_ms": 20.32,
+          "recall@20": 1.0,
+          "mrr@20": 1.0,
+          "ndcg@20": 1.0,
+          "top_results": [
+            {
+              "rank": 1,
+              "id": "java_page_3_chunk_1",
+              "source": "Java.pdf",
+              "page": 3,
+              "distance": 0.416190505027771
+            },
+            {
+              "rank": 2,
+              "id": "java_page_72_chunk_0",
+              "source": "Java.pdf",
+              "page": 72,
+              "distance": 0.4338942766189575
+            },
+            {
+              "rank": 3,
+              "id": "java_page_147_chunk_2",
+              "source": "Java.pdf",
+              "page": 147,
+              "distance": 0.43430638313293457
+            },
+            {
+              "rank": 4,
+              "id": "java_page_145_chunk_1",
+              "source": "Java.pdf",
+              "page": 145,
+              "distance": 0.4748309850692749
+            },
+            {
+              "rank": 5,
+              "id": "java_page_150_chunk_0",
+              "source": "Java.pdf",
+              "page": 150,
+              "distance": 0.4921780824661255
+            }
+          ],
+          "error": null
+        },
+        {
+          "question": "What information is shown in the Student class example?",
+          "category": "Java class example",
+          "retrieved_count": 20,
+          "latency_ms": 21.72,
+          "recall@20": 1.0,
+          "mrr@20": 1.0,
+          "ndcg@20": 1.0,
+          "top_results": [
+            {
+              "rank": 1,
+              "id": "java_page_3_chunk_1",
+              "source": "Java.pdf",
+              "page": 3,
+              "distance": 0.4354513883590698
+            },
+            {
+              "rank": 2,
+              "id": "java_page_75_chunk_0",
+              "source": "Java.pdf",
+              "page": 75,
+              "distance": 0.4592147469520569
+            },
+            {
+              "rank": 3,
+              "id": "java_page_165_chunk_0",
+              "source": "Java.pdf",
+              "page": 165,
+              "distance": 0.4939284324645996
+            },
+            {
+              "rank": 4,
+              "id": "java_page_85_chunk_1",
+              "source": "Java.pdf",
+              "page": 85,
+              "distance": 0.49899280071258545
+            },
+            {
+              "rank": 5,
+              "id": "java_page_72_chunk_0",
+              "source": "Java.pdf",
+              "page": 72,
+              "distance": 0.5053449869155884
+            }
+          ],
+          "error": null
+        }
+      ]
+    },
+    "pro_docs": {
+      "collection": "pro_docs",
+      "top_k": 20,
+      "question_count": 10,
+      "aggregate": {
+        "recall@20": 1.0,
+        "mrr@20": 0.95,
+        "ndcg@20": 0.9630929753571458,
+        "avg_latency_ms": 25.86081000044942,
+        "successful_questions": 10,
+        "failed_questions": 0
+      },
+      "per_question": [
+        {
+          "question": "What is object-oriented programming?",
+          "category": "OOP basics",
+          "retrieved_count": 20,
+          "latency_ms": 23.85,
+          "recall@20": 1.0,
+          "mrr@20": 1.0,
+          "ndcg@20": 1.0,
+          "top_results": [
+            {
+              "rank": 1,
+              "id": "java_page_2_semantic_chunk_0",
+              "source": "Java.pdf",
+              "page": 2,
+              "distance": 0.27126848697662354
+            },
+            {
+              "rank": 2,
+              "id": "java_page_3_semantic_chunk_0",
+              "source": "Java.pdf",
+              "page": 3,
+              "distance": 0.2713357210159302
+            },
+            {
+              "rank": 3,
+              "id": "java_page_2_semantic_chunk_1",
+              "source": "Java.pdf",
+              "page": 2,
+              "distance": 0.2730163335800171
+            },
+            {
+              "rank": 4,
+              "id": "java_page_2_semantic_chunk_4",
+              "source": "Java.pdf",
+              "page": 2,
+              "distance": 0.3163869380950928
+            },
+            {
+              "rank": 5,
+              "id": "java_page_2_semantic_chunk_3",
+              "source": "Java.pdf",
+              "page": 2,
+              "distance": 0.390802800655365
+            }
+          ],
+          "error": null
+        },
+        {
+          "question": "Which languages are described as using classes and objects?",
+          "category": "OOP basics",
+          "retrieved_count": 20,
+          "latency_ms": 22.52,
+          "recall@20": 1.0,
+          "mrr@20": 1.0,
+          "ndcg@20": 1.0,
+          "top_results": [
+            {
+              "rank": 1,
+              "id": "java_page_2_semantic_chunk_4",
+              "source": "Java.pdf",
+              "page": 2,
+              "distance": 0.29602599143981934
+            },
+            {
+              "rank": 2,
+              "id": "java_page_3_semantic_chunk_0",
+              "source": "Java.pdf",
+              "page": 3,
+              "distance": 0.3064916133880615
+            },
+            {
+              "rank": 3,
+              "id": "java_page_2_semantic_chunk_1",
+              "source": "Java.pdf",
+              "page": 2,
+              "distance": 0.31886786222457886
+            },
+            {
+              "rank": 4,
+              "id": "java_page_2_semantic_chunk_3",
+              "source": "Java.pdf",
+              "page": 2,
+              "distance": 0.3722171187400818
+            },
+            {
+              "rank": 5,
+              "id": "java_page_3_semantic_chunk_1",
+              "source": "Java.pdf",
+              "page": 3,
+              "distance": 0.3809781074523926
+            }
+          ],
+          "error": null
+        },
+        {
+          "question": "What is a class in object-oriented programming?",
+          "category": "Classes and objects",
+          "retrieved_count": 20,
+          "latency_ms": 19.5,
+          "recall@20": 1.0,
+          "mrr@20": 1.0,
+          "ndcg@20": 1.0,
+          "top_results": [
+            {
+              "rank": 1,
+              "id": "java_page_3_semantic_chunk_0",
+              "source": "Java.pdf",
+              "page": 3,
+              "distance": 0.09132826328277588
+            },
+            {
+              "rank": 2,
+              "id": "java_page_2_semantic_chunk_4",
+              "source": "Java.pdf",
+              "page": 2,
+              "distance": 0.12983745336532593
+            },
+            {
+              "rank": 3,
+              "id": "java_page_3_semantic_chunk_1",
+              "source": "Java.pdf",
+              "page": 3,
+              "distance": 0.2091538906097412
+            },
+            {
+              "rank": 4,
+              "id": "java_page_2_semantic_chunk_1",
+              "source": "Java.pdf",
+              "page": 2,
+              "distance": 0.23816686868667603
+            },
+            {
+              "rank": 5,
+              "id": "java_page_2_semantic_chunk_3",
+              "source": "Java.pdf",
+              "page": 2,
+              "distance": 0.33705073595046997
+            }
+          ],
+          "error": null
+        },
+        {
+          "question": "What are the main aspects of object-oriented programming?",
+          "category": "Classes and objects",
+          "retrieved_count": 20,
+          "latency_ms": 23.94,
+          "recall@20": 1.0,
+          "mrr@20": 1.0,
+          "ndcg@20": 1.0,
+          "top_results": [
+            {
+              "rank": 1,
+              "id": "java_page_2_semantic_chunk_2",
+              "source": "Java.pdf",
+              "page": 2,
+              "distance": 0.3625512719154358
+            },
+            {
+              "rank": 2,
+              "id": "java_page_2_semantic_chunk_1",
+              "source": "Java.pdf",
+              "page": 2,
+              "distance": 0.3841969966888428
+            },
+            {
+              "rank": 3,
+              "id": "java_page_2_semantic_chunk_0",
+              "source": "Java.pdf",
+              "page": 2,
+              "distance": 0.3977019190788269
+            },
+            {
+              "rank": 4,
+              "id": "java_page_2_semantic_chunk_4",
+              "source": "Java.pdf",
+              "page": 2,
+              "distance": 0.40586674213409424
+            },
+            {
+              "rank": 5,
+              "id": "java_page_3_semantic_chunk_0",
+              "source": "Java.pdf",
+              "page": 3,
+              "distance": 0.4262737035751343
+            }
+          ],
+          "error": null
+        },
+        {
+          "question": "Which six OOP concepts are listed in the Java notes?",
+          "category": "OOP concepts",
+          "retrieved_count": 20,
+          "latency_ms": 21.49,
+          "recall@20": 1.0,
+          "mrr@20": 0.5,
+          "ndcg@20": 0.6309297535714575,
+          "top_results": [
+            {
+              "rank": 1,
+              "id": "java_page_1_semantic_chunk_1",
+              "source": "Java.pdf",
+              "page": 1,
+              "distance": 0.2350025773048401
+            },
+            {
+              "rank": 2,
+              "id": "java_page_2_semantic_chunk_3",
+              "source": "Java.pdf",
+              "page": 2,
+              "distance": 0.28447556495666504
+            },
+            {
+              "rank": 3,
+              "id": "java_page_1_semantic_chunk_0",
+              "source": "Java.pdf",
+              "page": 1,
+              "distance": 0.35671132802963257
+            },
+            {
+              "rank": 4,
+              "id": "java_page_2_semantic_chunk_2",
+              "source": "Java.pdf",
+              "page": 2,
+              "distance": 0.4413721561431885
+            },
+            {
+              "rank": 5,
+              "id": "java_page_2_semantic_chunk_0",
+              "source": "Java.pdf",
+              "page": 2,
+              "distance": 0.441642165184021
+            }
+          ],
+          "error": null
+        },
+        {
+          "question": "What are some key features or advantages of OOP mentioned in the notes?",
+          "category": "OOP concepts",
+          "retrieved_count": 20,
+          "latency_ms": 22.07,
+          "recall@20": 1.0,
+          "mrr@20": 1.0,
+          "ndcg@20": 1.0,
+          "top_results": [
+            {
+              "rank": 1,
+              "id": "java_page_2_semantic_chunk_3",
+              "source": "Java.pdf",
+              "page": 2,
+              "distance": 0.4079122543334961
+            },
+            {
+              "rank": 2,
+              "id": "java_page_2_semantic_chunk_2",
+              "source": "Java.pdf",
+              "page": 2,
+              "distance": 0.43100684881210327
+            },
+            {
+              "rank": 3,
+              "id": "java_page_1_semantic_chunk_1",
+              "source": "Java.pdf",
+              "page": 1,
+              "distance": 0.47739672660827637
+            },
+            {
+              "rank": 4,
+              "id": "java_page_2_semantic_chunk_0",
+              "source": "Java.pdf",
+              "page": 2,
+              "distance": 0.495430052280426
+            },
+            {
+              "rank": 5,
+              "id": "java_page_3_semantic_chunk_3",
+              "source": "Java.pdf",
+              "page": 3,
+              "distance": 0.5617824196815491
+            }
+          ],
+          "error": null
+        },
+        {
+          "question": "What does a class usually represent in a program?",
+          "category": "Classes and objects",
+          "retrieved_count": 20,
+          "latency_ms": 20.79,
+          "recall@20": 1.0,
+          "mrr@20": 1.0,
+          "ndcg@20": 1.0,
+          "top_results": [
+            {
+              "rank": 1,
+              "id": "java_page_3_semantic_chunk_1",
+              "source": "Java.pdf",
+              "page": 3,
+              "distance": 0.15313124656677246
+            },
+            {
+              "rank": 2,
+              "id": "java_page_3_semantic_chunk_0",
+              "source": "Java.pdf",
+              "page": 3,
+              "distance": 0.25951844453811646
+            },
+            {
+              "rank": 3,
+              "id": "java_page_2_semantic_chunk_4",
+              "source": "Java.pdf",
+              "page": 2,
+              "distance": 0.32875126600265503
+            },
+            {
+              "rank": 4,
+              "id": "java_page_2_semantic_chunk_1",
+              "source": "Java.pdf",
+              "page": 2,
+              "distance": 0.36976099014282227
+            },
+            {
+              "rank": 5,
+              "id": "java_page_2_semantic_chunk_3",
+              "source": "Java.pdf",
+              "page": 2,
+              "distance": 0.46854329109191895
+            }
+          ],
+          "error": null
+        },
+        {
+          "question": "How does a class encapsulate behavior?",
+          "category": "Encapsulation",
+          "retrieved_count": 20,
+          "latency_ms": 21.52,
+          "recall@20": 1.0,
+          "mrr@20": 1.0,
+          "ndcg@20": 1.0,
+          "top_results": [
+            {
+              "rank": 1,
+              "id": "java_page_3_semantic_chunk_1",
+              "source": "Java.pdf",
+              "page": 3,
+              "distance": 0.38553404808044434
+            },
+            {
+              "rank": 2,
+              "id": "java_page_3_semantic_chunk_0",
+              "source": "Java.pdf",
+              "page": 3,
+              "distance": 0.41771864891052246
+            },
+            {
+              "rank": 3,
+              "id": "java_page_3_semantic_chunk_3",
+              "source": "Java.pdf",
+              "page": 3,
+              "distance": 0.4206309914588928
+            },
+            {
+              "rank": 4,
+              "id": "java_page_2_semantic_chunk_3",
+              "source": "Java.pdf",
+              "page": 2,
+              "distance": 0.45304369926452637
+            },
+            {
+              "rank": 5,
+              "id": "java_page_2_semantic_chunk_4",
+              "source": "Java.pdf",
+              "page": 2,
+              "distance": 0.4582939147949219
+            }
+          ],
+          "error": null
+        },
+        {
+          "question": "How does a class encapsulate its state according to the notes?",
+          "category": "Encapsulation",
+          "retrieved_count": 20,
+          "latency_ms": 44.5,
+          "recall@20": 1.0,
+          "mrr@20": 1.0,
+          "ndcg@20": 1.0,
+          "top_results": [
+            {
+              "rank": 1,
+              "id": "java_page_3_semantic_chunk_2",
+              "source": "Java.pdf",
+              "page": 3,
+              "distance": 0.43069374561309814
+            },
+            {
+              "rank": 2,
+              "id": "java_page_3_semantic_chunk_1",
+              "source": "Java.pdf",
+              "page": 3,
+              "distance": 0.44260871410369873
+            },
+            {
+              "rank": 3,
+              "id": "java_page_3_semantic_chunk_0",
+              "source": "Java.pdf",
+              "page": 3,
+              "distance": 0.5145748853683472
+            },
+            {
+              "rank": 4,
+              "id": "java_page_3_semantic_chunk_3",
+              "source": "Java.pdf",
+              "page": 3,
+              "distance": 0.5691406726837158
+            },
+            {
+              "rank": 5,
+              "id": "java_page_2_semantic_chunk_4",
+              "source": "Java.pdf",
+              "page": 2,
+              "distance": 0.5767015814781189
+            }
+          ],
+          "error": null
+        },
+        {
+          "question": "What information is shown in the Student class example?",
+          "category": "Java class example",
+          "retrieved_count": 20,
+          "latency_ms": 38.44,
+          "recall@20": 1.0,
+          "mrr@20": 1.0,
+          "ndcg@20": 1.0,
+          "top_results": [
+            {
+              "rank": 1,
+              "id": "java_page_3_semantic_chunk_1",
+              "source": "Java.pdf",
+              "page": 3,
+              "distance": 0.494961142539978
+            },
+            {
+              "rank": 2,
+              "id": "java_page_3_semantic_chunk_5",
+              "source": "Java.pdf",
+              "page": 3,
+              "distance": 0.5283514261245728
+            },
+            {
+              "rank": 3,
+              "id": "java_page_3_semantic_chunk_0",
+              "source": "Java.pdf",
+              "page": 3,
+              "distance": 0.551554262638092
+            },
+            {
+              "rank": 4,
+              "id": "java_page_3_semantic_chunk_2",
+              "source": "Java.pdf",
+              "page": 3,
+              "distance": 0.5547771453857422
+            },
+            {
+              "rank": 5,
+              "id": "java_page_2_semantic_chunk_4",
+              "source": "Java.pdf",
+              "page": 2,
+              "distance": 0.6091480255126953
+            }
+          ],
+          "error": null
+        }
+      ]
+    }
+  }
+}
