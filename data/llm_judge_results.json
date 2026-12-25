@@ -1,0 +1,130 @@
+{
+  "generated_at": "2026-12-25T17:37:40.288822+05:30",
+  "judge_model": "llama3.2:latest",
+  "evaluation_type": "LLM-as-a-Judge answer quality",
+  "scoring_scale": "1 (poor) to 5 (excellent)",
+  "summary": {
+    "baseline_docs": {
+      "questions_evaluated": 0,
+      "valid_judgements": 0,
+      "accuracy_average": null,
+      "completeness_average": null,
+      "groundedness_average": null,
+      "generation_latency_average_ms": null,
+      "judge_latency_average_ms": null
+    },
+    "pro_docs": {
+      "questions_evaluated": 1,
+      "valid_judgements": 1,
+      "accuracy_average": 4,
+      "completeness_average": 5,
+      "groundedness_average": 5,
+      "generation_latency_average_ms": 9102.38,
+      "judge_latency_average_ms": 5168.9
+    }
+  },
+  "results": [
+    {
+      "question": "What is object-oriented programming?",
+      "category": "OOP basics",
+      "collection": "pro_docs",
+      "expected_answer": "Object-oriented programming is an approach in which programs use classes and objects. The notes describe C++ and Java as object-oriented languages because they use classes and objects.",
+      "generated_answer": "Object-oriented programming (OOP) is a programming paradigm that focuses on objects and data, providing security, and implementing real-world entities [S6]. According to [S1], OOP languages like Java and C++ use classes and objects in their programs, and are called Object Oriented Programming languages [S3]. A class is a blueprint for creating objects in object-oriented programming, as stated in [S2]. Classes and objects are the two main aspects of object-oriented programming, with classes representing the set of properties or methods that are common to all objects of one type [S4].",
+      "retrieved_chunk_count": 20,
+      "context_chunk_count": 8,
+      "retrieved_sources": [
+        {
+          "source": "Java.pdf",
+          "page": 2,
+          "chunk_id": "java_page_2_semantic_chunk_0"
+        },
+        {
+          "source": "Java.pdf",
+          "page": 3,
+          "chunk_id": "java_page_3_semantic_chunk_0"
+        },
+        {
+          "source": "Java.pdf",
+          "page": 2,
+          "chunk_id": "java_page_2_semantic_chunk_1"
+        },
+        {
+          "source": "Java.pdf",
+          "page": 2,
+          "chunk_id": "java_page_2_semantic_chunk_4"
+        },
+        {
+          "source": "Java.pdf",
+          "page": 2,
+          "chunk_id": "java_page_2_semantic_chunk_3"
+        },
+        {
+          "source": "Java.pdf",
+          "page": 2,
+          "chunk_id": "java_page_2_semantic_chunk_2"
+        },
+        {
+          "source": "Java.pdf",
+          "page": 3,
+          "chunk_id": "java_page_3_semantic_chunk_1"
+        },
+        {
+          "source": "Java.pdf",
+          "page": 1,
+          "chunk_id": "java_page_1_semantic_chunk_5"
+        }
+      ],
+      "citations": [
+        "S6",
+        "S1",
+        "S3",
+        "S2",
+        "S4"
+      ],
+      "citation_sources": [
+        {
+          "source": "Java.pdf",
+          "page": 2,
+          "headline": "Key Features of OOP",
+          "chunk_id": "java_page_2_semantic_chunk_2"
+        },
+        {
+          "source": "Java.pdf",
+          "page": 2,
+          "headline": "Introduction to OOPS",
+          "chunk_id": "java_page_2_semantic_chunk_0"
+        },
+        {
+          "source": "Java.pdf",
+          "page": 2,
+          "headline": "Object Oriented Programming Languages",
+          "chunk_id": "java_page_2_semantic_chunk_1"
+        },
+        {
+          "source": "Java.pdf",
+          "page": 3,
+          "headline": "What is a Class in Object-Oriented Programming?",
+          "chunk_id": "java_page_3_semantic_chunk_0"
+        },
+        {
+          "source": "Java.pdf",
+          "page": 2,
+          "headline": "Classes",
+          "chunk_id": "java_page_2_semantic_chunk_4"
+        }
+      ],
+      "generation_latency_ms": 9102.38,
+      "accuracy_score": 4,
+      "accuracy_reason": "The answer accurately describes OOP as a paradigm that focuses on objects and data, but incorrectly states that it provides security (the reference answer only mentions security as a benefit of OOP).",
+      "completeness_score": 5,
+      "completeness_reason": "The answer covers all important points in the reference answer, including the definition of OOP, classes, and objects, as well as the benefits of OOP.",
+      "groundedness_score": 5,
+      "groundedness_reason": "The answer is grounded in the retrieved context, as it accurately quotes and references multiple documents (S1-S4) to support its claims about OOP.",
+      "overall_assessment": "The answer is mostly accurate, but contains a minor error regarding the provision of security. It is also complete and grounded in the retrieved context.",
+      "judge_model": "llama3.2:latest",
+      "judge_attempts": 1,
+      "judge_latency_ms": 5168.9,
+      "judge_error": null
+    }
+  ]
+}
