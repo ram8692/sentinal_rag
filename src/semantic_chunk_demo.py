@@ -1,12 +1,10 @@
 # 1. Import required libraries
 
-import json
-
 from ollama import chat
-from schemas import SemanticGroups
+from schemas import Chunks
 
 
-# 2. Original source document
+# 2. Original document
 
 SOURCE_TEXT = """
 Java supports Object Oriented Programming.
@@ -22,121 +20,71 @@ and methods of another class.
 """
 
 
-# 3. Divide document into paragraphs
-
-paragraphs = [
-    paragraph.strip()
-    for paragraph in SOURCE_TEXT.split("\n\n")
-    if paragraph.strip()
-]
-
-
-# 4. Attach an ID to every paragraph
-
-indexed_paragraphs = [
-    {
-        "id": index,
-        "text": paragraph
-    }
-    for index, paragraph in enumerate(paragraphs)
-]
-
-
-# 5. Convert paragraphs into JSON
-
-paragraph_data = json.dumps(
-    indexed_paragraphs,
-    ensure_ascii=False
-)
-
-
-# 6. Create Llama instruction
+# 3. System Prompt
 
 SYSTEM_PROMPT = """
 You are a professional document semantic chunking engine.
 
-Your job is to divide documents into meaningful,
-small, topic-based semantic chunks.
+Your task is to divide documents into meaningful
+topic-based semantic chunks.
 
 STRICT RULES:
 
-1. Understand the meaning of every paragraph.
+1. Understand the meaning of the complete document.
 
-2. Group paragraphs that discuss the same concept.
+2. Group related information together.
 
-3. Each semantic group must contain
-   a maximum of 2 paragraphs.
+3. Create separate chunks when the topic changes.
 
-4. Each semantic group must contain
-   at least 1 paragraph.
+4. Do not put the entire document into one chunk
+   unless it genuinely represents one inseparable topic.
 
-5. Never put more than 2 paragraph IDs
-   inside a single group.
+5. Avoid creating unnecessarily small chunks.
 
-6. Create a new group when the topic changes.
+6. Every chunk must have a meaningful headline.
 
-7. Keep paragraph IDs consecutive.
+7. Every chunk must have a short and accurate summary.
 
-8. Preserve the original paragraph order.
+8. original_text must contain the corresponding
+   original content from the source document.
 
-9. Every paragraph ID must be used exactly once.
+9. Do not invent information.
 
-10. Never skip a paragraph.
+10. Do not intentionally omit important information.
 
-11. Never duplicate a paragraph ID.
+11. Preserve the original wording as closely as possible.
 
-12. Generate a meaningful headline.
-
-13. Generate a short and accurate summary.
-
-14. Do not invent information.
-
-15. Do not rewrite original paragraph text.
-
-16. Return only the JSON structure
-    required by the provided schema.
-
-IMPORTANT:
-
-Following the maximum paragraph limit is mandatory.
-
-If you are unsure whether paragraphs belong together,
-prefer creating separate smaller groups.
+12. Return only the JSON structure defined by the schema.
 """
+
+
+# 4. User Prompt
+
 USER_PROMPT = f"""
-TASK:
+Analyze the following document.
 
-Analyze the following document paragraphs.
+Divide it into meaningful semantic chunks.
 
-Group them into meaningful semantic chunks.
+For each chunk provide:
 
-For this document:
+- headline
+- summary
+- original_text
 
-- Use approximately 3 semantic groups.
-- Never exceed 2 paragraphs per group.
-- Keep related concepts together.
-- Separate different concepts.
-- Every paragraph must be included exactly once.
+Keep related concepts together.
 
-Return these fields for each group:
+For this short document, aim for approximately
+3 to 5 meaningful chunks.
 
-1. headline
-2. summary
-3. paragraph_ids
+DOCUMENT:
 
-Do not return original paragraph text.
-Python will extract the original text using paragraph IDs.
-
-DOCUMENT PARAGRAPHS:
-
-{paragraph_data}
+{SOURCE_TEXT}
 """
 
-# 7. Send request to Ollama
 
-print("Sending paragraphs to Llama 3.2...")
+# 5. Send request to Llama
 
-print("Sending paragraphs to Llama 3.2...")
+print("Sending document to Llama 3.2...")
 
 response = chat(
 
@@ -156,112 +104,60 @@ response = chat(
 
     ],
 
-    format=SemanticGroups.model_json_schema(),
+    format=Chunks.model_json_schema(),
 
     options={
         "temperature": 0
     }
 )
 
-# 8. Extract response
+
+# 6. Extract response
 
 raw_response = response.message.content
 
 
-# 9. Validate response using Pydantic
+# 7. Validate response using Pydantic
 
-parsed_groups = SemanticGroups.model_validate_json(
-    raw_response
-)
+parsed_chunks = Chunks.model_validate_json(raw_response)
 
 
-# 10. Collect paragraph IDs
+# 8. Function to normalize whitespace
 
-actual_ids = [
-    paragraph_id
-    for group in parsed_groups.groups
-    for paragraph_id in group.paragraph_ids
-]
+def normalize_text(text):
+
+    return " ".join(text.split())
 
 
-# 11. Verify all paragraphs are used exactly once
-
-
-
-expected_ids = list(range(len(paragraphs)))
-
-if actual_ids != expected_ids:
-
-    raise ValueError(
-        f"Invalid paragraph grouping. Expected {expected_ids}, got {actual_ids}"
-    )
-
-# 12. Verify maximum group size
-
-for group in parsed_groups.groups:
-
-    if len(group.paragraph_ids) > 2:
-
-        raise ValueError(
-            "Chunk contains more than 2 paragraphs!"
-        )
-
-# 12. Build final semantic chunks using original text
-
-final_chunks = []
-
-for group in parsed_groups.groups:
-
-    original_text = "\n\n".join(
-        paragraphs[paragraph_id]
-        for paragraph_id in group.paragraph_ids
-    )
-
-    final_chunks.append({
-
-        "headline": group.headline,
-
-        "summary": group.summary,
-
-        "original_text": original_text,
-
-        "paragraph_ids": group.paragraph_ids
-
-    })
-
-
-# 13. Display results
+# 9. Display semantic chunks
 
 print("\nSemantic chunking completed!")
 
-print("\nTotal paragraphs:", len(paragraphs))
-
-print("Total semantic chunks:", len(final_chunks))
+print("\nTotal chunks:", len(parsed_chunks.chunks))
 
 
-for index, chunk in enumerate(final_chunks, start=1):
+for index, chunk in enumerate(parsed_chunks.chunks, start=1):
 
     print(f"\nChunk {index}")
 
-    print("Headline:", chunk["headline"])
+    print("Headline:", chunk.headline)
 
-    print("Summary:", chunk["summary"])
+    print("Summary:", chunk.summary)
 
-    print("Paragraph IDs:", chunk["paragraph_ids"])
+    print("Original Text:", chunk.original_text)
 
-    print("Original Text:", chunk["original_text"])
+    # Ignore line breaks and extra spaces during comparison
+
+    original = normalize_text(SOURCE_TEXT)
+
+    generated = normalize_text(chunk.original_text)
 
     print(
-        "Exact text found in source:",
-        chunk["original_text"] in SOURCE_TEXT
+        "Content preserved:",
+        generated in original
     )
 
 
-# 14. Final verification
+# 10. Final result
 
-all_exact = all(
-    chunk["original_text"] in SOURCE_TEXT
-    for chunk in final_chunks
-)
-
-print("\nAll original text preserved:", all_exact)
+print("\nAll chunks processed successfully!")

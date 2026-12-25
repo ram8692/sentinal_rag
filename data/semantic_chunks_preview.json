@@ -1,0 +1,255 @@
+[
+  {
+    "text": "Introduction To Java – Introduction to OOP, OOP Concepts, History of Java, Java buzzwords, How Java differs from C and C++, Structure of Java Program, data types, variables, constants, type conversion and casting, enumerated types, scope and life time of variables, operators, expressions , control statements, command line arguments , arrays.",
+    "headline": "Introduction to Java",
+    "summary": "Overview of Java programming language and its concepts",
+    "metadata": {
+      "source": "Java.pdf",
+      "doc_type": "pdf",
+      "page": 1,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "OOP Concepts, History of Java, Java buzzwords",
+    "headline": "Object-Oriented Programming (OOP) Concepts",
+    "summary": "Explanation of OOP concepts in Java",
+    "metadata": {
+      "source": "Java.pdf",
+      "doc_type": "pdf",
+      "page": 1,
+      "chunk_index": 1
+    }
+  },
+  {
+    "text": "History of Java",
+    "headline": "History of Java",
+    "summary": "Brief overview of Java's history",
+    "metadata": {
+      "source": "Java.pdf",
+      "doc_type": "pdf",
+      "page": 1,
+      "chunk_index": 2
+    }
+  },
+  {
+    "text": "Java buzzwords",
+    "headline": "Java Buzzwords",
+    "summary": "Explanation of Java-specific terms",
+    "metadata": {
+      "source": "Java.pdf",
+      "doc_type": "pdf",
+      "page": 1,
+      "chunk_index": 3
+    }
+  },
+  {
+    "text": "How Java differs from C and C++",
+    "headline": "Comparison with C and C++",
+    "summary": "Comparison of Java with C and C++",
+    "metadata": {
+      "source": "Java.pdf",
+      "doc_type": "pdf",
+      "page": 1,
+      "chunk_index": 4
+    }
+  },
+  {
+    "text": "Structure of Java Program",
+    "headline": "Structure of a Java Program",
+    "summary": "Explanation of Java program structure",
+    "metadata": {
+      "source": "Java.pdf",
+      "doc_type": "pdf",
+      "page": 1,
+      "chunk_index": 5
+    }
+  },
+  {
+    "text": "data types, variables, constants, type conversion and casting, enumerated types",
+    "headline": "Data Types and Variables",
+    "summary": "Explanation of data types and variables in Java",
+    "metadata": {
+      "source": "Java.pdf",
+      "doc_type": "pdf",
+      "page": 1,
+      "chunk_index": 6
+    }
+  },
+  {
+    "text": "scope and life time of variables",
+    "headline": "Scope and Lifetime of Variables",
+    "summary": "Explanation of variable scope and lifetime",
+    "metadata": {
+      "source": "Java.pdf",
+      "doc_type": "pdf",
+      "page": 1,
+      "chunk_index": 7
+    }
+  },
+  {
+    "text": "operators, expressions ",
+    "headline": "Operators and Expressions",
+    "summary": "Explanation of operators and expressions in Java",
+    "metadata": {
+      "source": "Java.pdf",
+      "doc_type": "pdf",
+      "page": 1,
+      "chunk_index": 8
+    }
+  },
+  {
+    "text": "control statements",
+    "headline": "Control Statements",
+    "summary": "Explanation of control statements in Java",
+    "metadata": {
+      "source": "Java.pdf",
+      "doc_type": "pdf",
+      "page": 1,
+      "chunk_index": 9
+    }
+  },
+  {
+    "text": "command line arguments ",
+    "headline": "Command Line Arguments",
+    "summary": "Explanation of command line arguments in Java",
+    "metadata": {
+      "source": "Java.pdf",
+      "doc_type": "pdf",
+      "page": 1,
+      "chunk_index": 10
+    }
+  },
+  {
+    "text": "arrays",
+    "headline": "Arrays",
+    "summary": "Explanation of arrays in Java",
+    "metadata": {
+      "source": "Java.pdf",
+      "doc_type": "pdf",
+      "page": 1,
+      "chunk_index": 11
+    }
+  },
+  {
+    "text": "Acronym of OOP: Object Oriented Programming. Languages like Pascal, C, FORTRAN, and COBOL are called procedure oriented programming languages Since in these languages, a programmer uses procedures or functions to perform a task When the programmer wants to write a program, he will first divide the task into separate sub tasks, each of which is expressed as functions/ procedures This approach is called procedure oriented approach.",
+    "headline": "Introduction to OOPS",
+    "summary": "Overview of Object Oriented Programming (OOPS) and its approach",
+    "metadata": {
+      "source": "Java.pdf",
+      "doc_type": "pdf",
+      "page": 2,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "The languages like C++ and Java use classes and object in their programs and are called Object Oriented Programming languages The main task is divided into several modules and these are represented as classes Each class can perform some tasks for which several methods are written in a class This approach is called Object Oriented approach",
+    "headline": "Object Oriented Programming Languages",
+    "summary": "Languages like C++ and Java use classes and objects in their programs",
+    "metadata": {
+      "source": "Java.pdf",
+      "doc_type": "pdf",
+      "page": 2,
+      "chunk_index": 1
+    }
+  },
+  {
+    "text": "Points to be noted: ● Focuses on objects and data ● It provides security. ● Bottom-Up approach. ● Implements real world entities like objects,classes etc. ● Fast and easier to execute. ● Code reusability",
+    "headline": "Key Features of OOP",
+    "summary": "Focuses on objects and data, provides security, and implements real world entities",
+    "metadata": {
+      "source": "Java.pdf",
+      "doc_type": "pdf",
+      "page": 2,
+      "chunk_index": 2
+    }
+  },
+  {
+    "text": "There are 6 OOP Concepts: ● Object. ● Class. ● Polymorphism. ● Inheritance. ● Encapsulation. ● Abstraction.",
+    "headline": "OOP Concepts",
+    "summary": "Overview of the 6 OOP Concepts",
+    "metadata": {
+      "source": "Java.pdf",
+      "doc_type": "pdf",
+      "page": 2,
+      "chunk_index": 3
+    }
+  },
+  {
+    "text": "Classes and objects are the two main aspects of object-oriented programming. Class: It is a user-defined blueprint or prototype from which objects are created. Or A collection of objects is called Class. ● It represents the set of properties or methods that are common to all objects of one type. ● Class is a logical entity. ● It doesn‘t consume any space.",
+    "headline": "Classes",
+    "summary": "Definition and characteristics of classes",
+    "metadata": {
+      "source": "Java.pdf",
+      "doc_type": "pdf",
+      "page": 2,
+      "chunk_index": 4
+    }
+  },
+  {
+    "text": "In object-oriented programming, a class is a programming language construct that is used as a blueprint to create objects.",
+    "headline": "What is a Class in Object-Oriented Programming?",
+    "summary": "A class is a blueprint for creating objects in object-oriented programming.",
+    "metadata": {
+      "source": "Java.pdf",
+      "doc_type": "pdf",
+      "page": 3,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "Usually, a class represents a person, place, or thing - it is an abstraction of a concept within a computer program",
+    "headline": "Attributes and Methods of a Class",
+    "summary": "A class represents a person, place, or thing and encapsulates its state and behavior.",
+    "metadata": {
+      "source": "Java.pdf",
+      "doc_type": "pdf",
+      "page": 3,
+      "chunk_index": 1
+    }
+  },
+  {
+    "text": "It encapsulates state through data placeholders called member variables;",
+    "headline": "Encapsulation in a Class",
+    "summary": "A class encapsulates its state through data placeholders called member variables.",
+    "metadata": {
+      "source": "Java.pdf",
+      "doc_type": "pdf",
+      "page": 3,
+      "chunk_index": 2
+    }
+  },
+  {
+    "text": "it encapsulates behavior through reusable code called methods.",
+    "headline": "Behavioral Encapsulation in a Class",
+    "summary": "A class encapsulates behavior through reusable code called methods.",
+    "metadata": {
+      "source": "Java.pdf",
+      "doc_type": "pdf",
+      "page": 3,
+      "chunk_index": 3
+    }
+  },
+  {
+    "text": "Syntax: class <class_name> { Properties (variables); Actions (methods); }",
+    "headline": "Syntax of a Class",
+    "summary": "A class is defined using the 'class' keyword followed by the class name.",
+    "metadata": {
+      "source": "Java.pdf",
+      "doc_type": "pdf",
+      "page": 3,
+      "chunk_index": 4
+    }
+  },
+  {
+    "text": "eg: class Student{ int rollNo; //properties -- variables String name; void display () { //methods –actions System.out.println (",
+    "headline": "Example of a Class",
+    "summary": "A class can be defined with properties (variables) and actions (methods).",
+    "metadata": {
+      "source": "Java.pdf",
+      "doc_type": "pdf",
+      "page": 3,
+      "chunk_index": 5
+    }
+  }
+]
